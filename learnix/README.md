@@ -4,7 +4,7 @@
 
 ## How do I get started?
 
-Tap **Start lesson** on the Today tab. You can also take a placement test or open Dialogues to practice a short conversation. You can start without an account.
+Tap **Start lesson** on the Today tab. You can also take a placement test or open **Conversations** to practice a short conversation. You can start without an account.
 
 ## Can I study offline?
 
